@@ -1,5 +1,5 @@
 /* ============================================================
-   I18N BASE — translations shared on every page
+   I18N BASE, translations shared on every page
    (header, nav, footer, common UI labels)
    ============================================================ */
 window.I18N_BASE = {
@@ -23,7 +23,7 @@ window.I18N_BASE = {
     // CTA strip
     "cta-eb":    "Kontakt os",
     "cta-title": "Spørgsmål om din medicin? <em>Vi er her.</em>",
-    "cta-desc":  "På telefon, e-mail eller personligt — vi tager os tid til dig på alle vores seks apoteker.",
+    "cta-desc":  "På telefon, e-mail eller personligt, vi tager os tid til dig på alle vores seks apoteker.",
     // Footer
     "foot-desc":     "Dansk lokalapotek med seks afdelinger i Horsens, Brædstrup og Østbirk. Professionel rådgivning siden 1962.",
     "foot-c1":       "Ydelser",
@@ -77,7 +77,7 @@ window.I18N_BASE = {
     "nav-cta":      "Find a pharmacy",
     "cta-eb":    "Get in touch",
     "cta-title": "Questions about your medication? <em>We're here.</em>",
-    "cta-desc":  "By phone, email or in person — we serve with warmth and without rush, at any of our six locations.",
+    "cta-desc":  "By phone, email or in person, we serve with warmth and without rush, at any of our six locations.",
     "foot-desc":     "Danish community pharmacy with six locations in Horsens, Brædstrup and Østbirk. Professional advice since 1962.",
     "foot-c1":       "Services",
     "foot-c2":       "Pharmacies",
@@ -128,7 +128,7 @@ window.I18N_BASE = {
     "nav-cta":      "Encontrar farmácia",
     "cta-eb":    "Fale conosco",
     "cta-title": "Tem dúvidas sobre seu medicamento? <em>Estamos aqui.</em>",
-    "cta-desc":  "Por telefone, e-mail ou pessoalmente — atendemos com calor e sem pressa, em qualquer uma das nossas seis unidades.",
+    "cta-desc":  "Por telefone, e-mail ou pessoalmente, atendemos com calor e sem pressa, em qualquer uma das nossas seis unidades.",
     "foot-desc":     "Farmácia comunitária dinamarquesa com seis unidades em Horsens, Brædstrup e Østbirk. Aconselhamento profissional desde 1962.",
     "foot-c1":       "Serviços",
     "foot-c2":       "Farmácias",

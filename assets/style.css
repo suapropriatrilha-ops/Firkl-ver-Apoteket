@@ -610,3 +610,16 @@ button { font-family: inherit; cursor: pointer; }
   .slide-content { padding-left: 20px; padding-right: 20px; }
   .store-hero-meta { flex-direction: column; gap: 16px; }
 }
+
+/* Logo fixes: no white box in header, clean badge in footer */
+.nav .logo img {
+  width: 56px; height: 56px; padding: 4px;
+  background: #fff; border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--line);
+  object-fit: contain;
+}
+.footer-brand .logo img {
+  width: 64px; height: 64px; padding: 5px;
+  background: #fff; border-radius: 50%;
+  object-fit: contain; filter: none;
+}

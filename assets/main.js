@@ -1,5 +1,5 @@
 /* ============================================================
-   Firkløver Apoteket — site logic
+   Firkløver Apoteket, site logic
    - Language switcher (DA/EN/PT) with localStorage persistence
    - Hero carousel (autoplay, dots, arrows, keyboard, hover-pause)
    - Scroll-reveal observer
