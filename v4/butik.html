@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varer | Firkløver Apoteket</title>
+<meta name="description" content="Reservér hudpleje, vitaminer og babypleje, og hent på et af vores seks apoteker i Horsens, Brædstrup og Østbirk.">
+<meta name="theme-color" content="#DCD5F4">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="v2-skip">Spring til indhold</a>
+<div class="demo-note" role="note"><p data-i18n="v4-demo">Designforslag: varer, priser og tilbud er eksempler. Der kan ikke reserveres endnu.</p></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.png" alt="" width="64" height="44">
+      <span class="brand-name">Firkløver Apoteket<small data-i18n="logo-tag">Seks apoteker · Danmark</small></span>
+    </a>
+    <ul class="main-nav" id="main-nav">
+      <li><a href="butik.html" data-i18n="nav-shop" aria-current="page">Varer</a></li>
+      <li><a href="vacciner.html" data-i18n="nav-vacc">Vacciner</a></li>
+      <li><a href="sundhedsydelser.html" data-i18n="nav-services">Sundhedsydelser</a></li>
+      <li><a href="apoteker.html" data-i18n="nav-stores">Apoteker</a></li>
+      <li><a href="kontakt.html" data-i18n="nav-contact">Kontakt</a></li>
+    </ul>
+    <div class="lang-switcher" role="group" aria-label="Sprog / Language">
+      <button class="lang-btn active" data-lang="da" aria-pressed="true">DA</button>
+      <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+    </div>
+    <button type="button" class="bag-btn" data-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2"/></svg><span data-i18n="v4-bag">Min reservation</span><span class="bag-count" data-count>0</span></button>
+    <button class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+  </div>
+</header>
+<main id="main" class="shop-main">
+  <div class="wrap">
+    <h1 data-i18n="nav-shop">Varer</h1>
+    <div class="shop-tools">
+      <div class="cats"><button type="button" data-cat="all" aria-pressed="false" data-i18n="v4-all">Alle varer</button><button type="button" data-cat="offer" aria-pressed="false" data-i18n="v4-offers">Tilbud</button><button type="button" data-cat="skin" aria-pressed="false" data-i18n="v4-skin">Hudpleje</button><button type="button" data-cat="vit" aria-pressed="false" data-i18n="v4-vit">Vitaminer og kosttilskud</button><button type="button" data-cat="family" aria-pressed="false" data-i18n="v4-family">Børn og familie</button></div>
+      <label><span data-i18n="v4-sort">Sortér</span> <select data-sort><option value="std" data-i18n="v4-sort-std">Anbefalet</option><option value="low" data-i18n="v4-sort-low">Laveste pris</option><option value="high" data-i18n="v4-sort-high">Højeste pris</option></select></label>
+    </div>
+    <div class="pickup" data-pickup></div>
+    <ul class="shelf" data-shelf="shop"></ul>
+  </div>
+</main>
+<div class="mobile-bar">
+  <a class="btn btn-outline" href="tel:+4576254200" data-i18n="v2-call">Ring</a>
+  <button type="button" class="bag-btn" data-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2"/></svg><span data-i18n="v4-bag">Min reservation</span><span class="bag-count" data-count>0</span><span data-bar-total></span></button>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="brand">
+          <img src="assets/img/logo.png" alt="" width="64" height="44">
+          <span class="brand-name">Firkløver Apoteket<small data-i18n="logo-tag-foot">Seks apoteker · Danmark</small></span>
+        </a>
+        <p data-i18n="foot-desc">Dansk lokalapotek med seks afdelinger i Horsens, Brædstrup og Østbirk. Professionel rådgivning siden 1962.</p>
+      </div>
+      <div>
+        <h5 data-i18n="foot-c1">Ydelser</h5>
+        <ul>
+          <li><a href="sundhedsydelser.html" data-i18n="nav-services">Sundhedsydelser</a></li>
+          <li><a href="vacciner.html" data-i18n="nav-vacc">Vacciner</a></li>
+          <li><a href="medicingennemgang.html" data-i18n="nav-review">Medicingennemgang</a></li>
+          <li><a href="forsendelse.html" data-i18n="nav-delivery">Forsendelse</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="foot-c2">Apoteker</h5>
+        <ul>
+          <li><a href="apoteker/soendergade.html">Søndergade</a></li>
+          <li><a href="apoteker/bankager.html">Bankager</a></li>
+          <li><a href="apoteker/braedstrup.html">Brædstrup</a></li>
+          <li><a href="apoteker/oestbirk.html">Østbirk</a></li>
+          <li><a href="apoteker/horsens-bilka.html">Horsens-Bilka</a></li>
+          <li><a href="apoteker/stensballe.html">Stensballe</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="foot-c3">Virksomhed</h5>
+        <ul>
+          <li><a href="om-os.html" data-i18n="foot-about">Om os</a></li>
+          <li><a href="kontakt.html" data-i18n="nav-contact">Kontakt</a></li>
+          <li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Firkløver Apoteket</span>
+      <span data-i18n="foot-credits">Lavet med omhu i Horsens, Danmark</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/i18n-base.js"></script>
+<script src="assets/products.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>
