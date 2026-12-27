@@ -22,6 +22,36 @@
     return merged;
   }
 
+  // ---------------- Online shop picker ----------------
+  // Each pharmacy has its own shop on dinApoteker.dk. General "Køb online" buttons
+  // ([data-shop]) open this list; without JavaScript they lead to index.html#netbutik.
+  const SHOPS = [
+    ['Søndergade', 'Horsens', 'https://www.dinapoteker.dk/a/horsenssoendergade'],
+    ['Bankager', 'Horsens', 'https://www.dinapoteker.dk/a/bankager'],
+    ['Brædstrup', 'Brædstrup', 'https://www.dinapoteker.dk/a/braedstrup'],
+    ['Østbirk', 'Østbirk', 'https://www.dinapoteker.dk/a/oestbirk'],
+    ['Horsens-Bilka', 'Horsens', 'https://www.dinapoteker.dk/a/horsensbilka'],
+    ['Stensballe', 'Horsens', 'https://www.dinapoteker.dk/a/stensballe']
+  ];
+  const picker = document.createElement('dialog');
+  picker.className = 'shop-picker';
+  picker.setAttribute('aria-labelledby', 'shop-picker-title');
+  picker.innerHTML =
+    '<div class="shop-picker-head"><h2 class="serif" id="shop-picker-title" data-i18n="shop-pick"></h2>' +
+    '<button type="button" class="shop-picker-close" data-i18n-attr="aria-label:shop-close">×</button></div>' +
+    '<div class="shop-list">' +
+    SHOPS.map(([name, town, url]) => `<a href="${url}" target="_blank" rel="noopener"><span><strong>${name}</strong><small>${town}</small></span></a>`).join('') +
+    '</div><p data-i18n="shop-note"></p>';
+  document.body.appendChild(picker);
+  document.querySelectorAll('[data-shop]').forEach((b) => b.addEventListener('click', (e) => {
+    if (typeof picker.showModal !== 'function') return;
+    e.preventDefault();
+    picker.showModal();
+  }));
+  picker.addEventListener('click', (e) => {
+    if (e.target === picker || e.target.closest('a, .shop-picker-close')) picker.close();
+  });
+
   const T = buildDict();
   const langButtons = document.querySelectorAll('.lang-btn');
 
