@@ -40,7 +40,7 @@
     '<div class="shop-picker-head"><h2 class="serif" id="shop-picker-title" data-i18n="shop-pick"></h2>' +
     '<button type="button" class="shop-picker-close" data-i18n-attr="aria-label:shop-close">×</button></div>' +
     '<div class="shop-list">' +
-    SHOPS.map(([name, town, url]) => `<a href="${url}" target="_blank" rel="noopener"><span><strong>${name}</strong><small>${town}</small></span></a>`).join('') +
+    SHOPS.map(([name, town, url]) => `<a href="${url}" target="_blank" rel="noopener"><span><strong>${name}</strong><small>${town}</small></span><span class="shop-icon" aria-hidden="true"></span></a>`).join('') +
     '</div><p data-i18n="shop-note"></p>';
   document.body.appendChild(picker);
   document.querySelectorAll('[data-shop]').forEach((b) => b.addEventListener('click', (e) => {

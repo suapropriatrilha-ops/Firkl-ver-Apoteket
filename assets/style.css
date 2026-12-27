@@ -613,13 +613,13 @@ button { font-family: inherit; cursor: pointer; }
 
 /* Logo fixes: no white box in header, clean badge in footer */
 .nav .logo img {
-  width: 56px; height: 56px; padding: 4px;
+  width: 88px; height: 88px; padding: 3px;
   background: #fff; border-radius: 50%;
   box-shadow: 0 0 0 1px var(--line);
   object-fit: contain;
 }
 .footer-brand .logo img {
-  width: 64px; height: 64px; padding: 5px;
+  width: 132px; height: 132px; padding: 5px;
   background: #fff; border-radius: 50%;
   object-fit: contain; filter: none;
 }
@@ -632,7 +632,8 @@ button { font-family: inherit; cursor: pointer; }
 .shop-list a:hover, .shop-list a:focus-visible { background: var(--lime); }
 .shop-list strong { display: block; font-family: 'Newsreader', serif; font-weight: 400; font-size: 24px; line-height: 1.15; }
 .shop-list small { font-size: 13.5px; opacity: 0.75; }
-.shop-list svg { width: 22px; height: 22px; flex-shrink: 0; }
+.shop-icon { display: inline-block; width: 24px; height: 24px; flex-shrink: 0; background: url("img/dinapoteker.svg") center / contain no-repeat; }
+.shop-list .shop-icon { width: 34px; height: 34px; }
 .shop-band { background: var(--cream); padding: 56px 0; }
 .shop-band-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; flex-wrap: wrap; }
 .shop-band h2 { font-weight: 400; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; color: var(--green-deep); margin-bottom: 10px; }
@@ -676,4 +677,27 @@ button { font-family: inherit; cursor: pointer; }
   .slide-content { padding-bottom: 72px; }
   .slide p.lede { margin-bottom: 24px; }
   .slide-tag, .slide h1 { margin-bottom: 18px; }
+}
+
+/* Larger logo: tighter header padding keeps the bar compact */
+.nav { padding-top: 10px; padding-bottom: 10px; }
+.logo img { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .nav { padding-top: 8px; padding-bottom: 8px; }
+  .nav .logo img { width: 68px; height: 68px; }
+  .footer-brand .logo img { width: 112px; height: 112px; }
+}
+@media (max-width: 430px) {
+  .nav { gap: 8px; }
+  .nav .logo { gap: 8px; }
+  .nav .logo img { width: 62px; height: 62px; }
+  .nav .logo-text { font-size: 17px; }
+  .nav-shop { padding: 12px; font-size: 13.5px; }
+  .nav-shop .shop-icon { width: 20px; height: 20px; }
+  .nav .menu-toggle { padding: 8px 4px; }
+}
+@media (max-width: 375px) {
+  .nav .logo img { width: 56px; height: 56px; }
+  .nav .logo-text { font-size: 16px; }
+  .nav-shop { padding: 11px 10px; font-size: 13px; gap: 6px; }
 }
