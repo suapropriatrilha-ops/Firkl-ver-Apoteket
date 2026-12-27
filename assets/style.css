@@ -222,8 +222,6 @@ button { font-family: inherit; cursor: pointer; }
 .slide-2 .slide-visual { background: linear-gradient(140deg, #d4a374, #a47645); display: flex; align-items: center; justify-content: center; }
 .slide-2 .promo-card-vis { background: var(--paper); color: var(--ink); padding: 48px 56px; border-radius: 24px; box-shadow: var(--shadow-3); max-width: 380px; transform: rotate(-2deg); }
 .slide-2 .promo-card-vis .brand { font-family: 'Newsreader', serif; font-size: 36px; line-height: 1; color: var(--green-deep); margin-bottom: 8px; }
-.slide-2 .promo-card-vis .pct { font-family: 'Newsreader', serif; font-size: 96px; line-height: 0.9; color: var(--green-dark); }
-.slide-2 .promo-card-vis .pct em { font-style: italic; }
 .slide-2 .promo-card-vis .label { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--ink-soft); margin-top: 8px; }
 
 .slide-3 .slide-visual { background: linear-gradient(155deg, #6FBF8A, var(--green-deep)); display: grid; place-items: center; }
@@ -701,3 +699,8 @@ button { font-family: inherit; cursor: pointer; }
   .nav .logo-text { font-size: 16px; }
   .nav-shop { padding: 11px 10px; font-size: 13px; gap: 6px; }
 }
+
+.slide-2 .promo-card-vis .brand + .brand { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 14px; }
+.slide-2 .promo-card-vis .label { margin-top: 20px; }
+.slide-2 .promo-card-vis { position: relative; z-index: 1; }
+@media (max-width: 1024px) { .slide .slide-visual { display: none; } }
